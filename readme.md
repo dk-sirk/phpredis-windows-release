@@ -2,6 +2,14 @@
 
 PhpRedis extension pre-complied binary DLL for windows. PHP 8.0 / 8.1 / 8.2 / 8.3 / 8.4 / 8.5 / 8.6 + PhpRedis 6.2 / 6.3 is Ready.
 
+## NOTICE
+
+This is an independent community compiled build, NOT official PhpRedis release.
+
+## LICENSE
+
+see the Licenses folder.
+
 ## Links
 
 * [PHP](https://www.php.net)
