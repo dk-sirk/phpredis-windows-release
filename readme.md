@@ -6,12 +6,9 @@ PhpRedis extension pre-complied binary DLL for windows. PHP 8.0 / 8.1 / 8.2 / 8.
 
 This is an independent community compiled build, NOT official PhpRedis release.
 
-## LICENSE
-
-see the Licenses folder.
-
 ## Links
 
+* **[Run XDebug on PHP 8.6? Click here!](https://github.com/dk-sirk/php-ydebug-windows-release)**
 * [PHP](https://www.php.net)
 * [PHP SDK Binary Tools](https://github.com/php/php-sdk-binary-tools)
 * [PhpRedis](https://github.com/phpredis/phpredis)
